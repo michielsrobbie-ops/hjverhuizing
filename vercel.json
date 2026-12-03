@@ -8,7 +8,6 @@
     { "source": "/:path(.*)", "has": [{ "type": "host", "value": "www.hjverhuizing.nl" }], "destination": "https://hjverhuizing.nl/:path", "permanent": true },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/:path*/index.html", "destination": "/:path*/", "permanent": true },
-    { "source": "/verzend.php", "destination": "/", "permanent": false },
 
     { "source": "/feed{/}?", "destination": "/kennisbank/", "permanent": true },
     { "source": "/comments/feed{/}?", "destination": "/kennisbank/", "permanent": true },
